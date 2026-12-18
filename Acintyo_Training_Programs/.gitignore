@@ -1,0 +1,8 @@
+# Java compiled files
+*.class
+bin/
+
+# Eclipse and STS files
+.metadata/
+.settings/
+.sts4-cache/
