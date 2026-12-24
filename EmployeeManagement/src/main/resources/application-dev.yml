@@ -1,0 +1,38 @@
+spring : 
+  # Database Configuration
+   datasource:
+      driver-class-name : com.mysql.cj.jdbc.Driver
+      url: jdbc:mysql:///springdb7_30
+      username : root
+      password : 251004
+      #driver-class-name : oracle.jdbc.OracleDriver
+      #url : jdbc:oracle:thin:@localhost:1521:orcl
+      #username : sainit
+      #password : sainit
+    # Hibernate
+   jpa :
+      database-platform : org.hibernate.dialect.MySQLDialect
+      # database-platform : org.hibernate.dialect.OracleDialect
+      hibernate :
+        ddl-auto : update
+      show-sql :  true
+      properties :
+        hibernate : 
+           enable_lazy_load_no_trans : true
+# root logging level
+logging :
+  level :
+    root : INFO
+  # Application package logging
+    com:
+      sai_acintyo : DEBUG
+  pattern :
+     console : "%d{yyyy-MM-dd HH:mm:ss} %-5level %logger{36} - %msg%n"
+  file :
+     name : logs/employee-management.log
+
+
+eureka:
+  client:
+    service-url:
+      defaultZone: http://localhost:8761/eureka/
